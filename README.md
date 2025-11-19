@@ -1,0 +1,2 @@
+# GUERRA
+server do mine
